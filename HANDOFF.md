@@ -1,8 +1,8 @@
 # Project $100 · Current handoff
 
-**Last updated 25 December 2026 SGT · Day 1 of 30 · Research complete, prototype pending**
+**Last updated 26 December 2026 SGT · Day 2 of 30 · Private prototype tested, pre-launch**
 
-**Next action** — Build and independently test one Excel workbook for home bakers. Produce a populated example and blank copy. No workbook has been built or published yet. The immediate work needs no seller credentials or spend.
+**Next action** — Test a late second order against a previously agreed quote. Work through the cancellation and pricing cases privately, then implement the seller’s own pricing rule and worked example when available. Verify the revised files in desktop Excel. Reuse v1 and the existing research.
 
 ## Current state
 
@@ -11,23 +11,23 @@
 | Experiment | 25 December 2026 through 23 January 2027 inclusive, Singapore time |
 | Success | Positive cumulative net operating profit after every incremental cost. Any positive amount qualifies. |
 | Budget | S$100 hard cap, S$0 spent, S$100 available |
-| Trading status | No live store, orders, revenue, payouts or profit |
-| Test offer | S$9.90 bakery order pricing workbook on Etsy, no paid ads |
+| Trading status | No live store. 0 confirmed orders. Revenue, refunds, net operating profit, cash received and pending payouts each S$0. No traffic data. |
+| Test offer | S$9.90 bakery order pricing workbook on Etsy, no paid ads. Price untested. |
 | Evidence | [17 listings, purchase signals, caveats and fee calculations](research/2026-12-25.md) |
 | Fallback | Simple job costing for small contractors with approved variations and outstanding balances |
 
 ## Why this test
 
-Several bakery products show purchase activity. Buyers described doing manual conversions and maintaining duplicate formulas. The workbook should update all affected recipes from one ingredient price change, then show the impact on an order. Demand for this exact product remains unproven.
+Several bakery products show purchase activity. Buyers described doing manual conversions and maintaining duplicate formulas. Free calculators already cover basic costs. Other listings cover surplus. The test is whether linked ingredient prices and sharing one bake between two orders justify paying for a workbook. Demand for this exact product remains unproven.
 
-## First build and independent checks
+## Private build and independent checks · 26 December
 
-Forge should first produce one offline Excel prototype with a populated example and a clean copy. Audit should calculate expected outputs independently and check the actual file. Use synthetic data. Keep employer, client and customer data out of the workbook.
-
-1. A 2 kg bag costing $6 must charge $0.75 for 250 g. Reprice it to $8 and check that 250 g becomes $1 and 500 g becomes $2 everywhere in live estimates. Accepted quotes must remain unchanged.
-2. Block incompatible units without a supplied conversion. Reject zero yield, missing costs and margins of 100% or more. Never silently treat missing inputs as zero.
-3. For 30 cookies at 24 per full batch, show two batches and 18 extra cookies. At $12 per batch including labour and $3 total packaging, charge $27 in costs to the order when no extras are sold. A 25% margin requires $36 before sales fees. A 25% markup gives $33.75.
-4. Test a full batch, a one-cookie overrun and shared batches. Check there is no double-counting. Reopen and recalculate the file, inspect small-screen instructions and confirm the blank copy contains no sample costs.
+- Library contains `BakePair_Buyer_v1.zip` with `BakePair_Example_v1.xlsx`, `BakePair_Blank_v1.xlsx` and `Quick_Start.txt`. The separate `BakePair_Launch_v1.zip` holds four real worksheet previews, draft listing and AI disclosure, comparison and launch notes, private source and test results. Keep both packages private during review.
+- The workbook converts compatible units, shares ingredient costs across recipes, includes labour and packaging, prices whole batches and allocates a shared bake by pieces ordered. It compares margin with markup. Agreed prices require a manual values-only archive step.
+- Independent testing passed 122 checks over 13 synthetic scenarios. LibreOffice Calc recalculated all 4,212 formula results across those cases with no discrepancies. The formatted copies passed 42 further assertions on reopening in the authoring engine. Reviewed previews and blank inputs. Corrected the rate warning and reran checks.
+- Verified a 30-piece order with 18 extras, the 24-to-25 piece cost jump, shared orders without double counting, repricing two recipes without changing an archived price, and blocking incomplete or incompatible inputs. Rechecked ZIP contents.
+- Remaining checks include a desktop Excel walkthrough, archive save and reopen, and thumbnail readability. The live split assumes simultaneous orders. Adding a later order reprices both live quotes. An archived price stays fixed but does not affect allocation.
+- Launch remains on hold for meaningful seller design input, updated disclosure, platform eligibility, actual fees and explicit launch permission. Keep owner verification and payout details outside the repository. No live offer or paid test has been started.
 
 ## Who handles the work
 
