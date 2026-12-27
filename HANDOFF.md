@@ -1,8 +1,8 @@
 # Project $100 · Current handoff
 
-**Last updated 26 December 2026 SGT · Day 2 of 30 · Private prototype tested, pre-launch**
+**Last updated 27 December 2026 SGT · Day 3 of 30 · Private testing, pre-launch**
 
-**Next action** — Test a late second order against a previously agreed quote. Work through the cancellation and pricing cases privately, then implement the seller’s own pricing rule and worked example when available. Verify the revised files in desktop Excel. Reuse v1 and the existing research.
+**Next action** — Prepare a legible small-screen listing cover from the real simultaneous-order example and verify its thumbnail. Make the simultaneous-only scope clear in the buyer guide and listing copy. If the seller supplies a rule and worked example, incorporate them and rerun the tests. Check desktop Excel and the offline design page in a browser when available.
 
 ## Current state
 
@@ -19,6 +19,15 @@
 ## Why this test
 
 Several bakery products show purchase activity. Buyers described doing manual conversions and maintaining duplicate formulas. Free calculators already cover basic costs. Other listings cover surplus. The test is whether linked ingredient prices and sharing one bake between two orders justify paying for a workbook. Demand for this exact product remains unproven.
+
+## Late orders and cancellations · 27 December 2026 SGT
+
+- The original workbook allocates shared costs correctly when both quotes are open. If A has already accepted, combining its archived price with B’s recalculated shared quote can lose money when B triggers another batch. Keep v1 limited to simultaneous pricing. The buyer package is unchanged.
+- A values-only archive entry stayed fixed through save, reopen and recalculation. Checked the late-order copy in LibreOffice Calc as well. Neither the archive nor deleting a quantity automatically accounts for sunk costs or refunds.
+- Compared 42 deliberately selected order pairs against independent fractional arithmetic. With A fixed, using B’s simultaneous quote missed the margin target in 16 pairs, including 5 losses. These are synthetic boundary tests, not observed sales or a forecast.
+- A proposed minimum met the target in all 42 cases assuming both customers paid. Documented cancellation exposure before baking and after packing. Keep the proposed rule separate from the product pending seller input.
+- Private Library file `BakePair_Late_Orders_v1_1.html` compares worked cases and collects a seller-authored rule and example offline. Checked 346 displayed numbers and the note contents with a simulated page in Node. Browser layout and actual download remain unverified. Native Excel remains unavailable here.
+- No spend, listing, account changes, sales or new analytics. Existing launch requirements remain in force.
 
 ## Private build and independent checks · 26 December
 
